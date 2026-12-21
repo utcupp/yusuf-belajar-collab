@@ -10,4 +10,4 @@ print ( "Alamat        :" , alamat , "\n                Kota " , kota )
 print ( "Hobi          :" , hobi )
 print ( "=======================================" )
 
-print ("halo file ini telah diubah oleh yusuf second")
+print ("halo file ini telah diperbaiki oleh yusuf second")
